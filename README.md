@@ -30,6 +30,9 @@
 | 📜 CHANGELOG | https://github.com/pwojczyn/NieboGuard-Community/blob/main/CHANGELOG.md | ✅ |
 | 📋 Roadmap | https://github.com/pwojczyn/NieboGuard-Community/blob/main/ROADMAP.md | ✅ |
 | 📘 Installation Guide | https://github.com/pwojczyn/NieboGuard-Community/blob/main/INSTALL.md | ✅ |
+| 🌐 Telegram Channel | https://t.me/NieboGuard | ✅ Verified |
+| 🤖 Telegram Bot | https://t.me/NieboGuardBot | ✅ Verified |
+| 👥 Telegram Group | https://t.me/nieboguardcommunity | ✅ Verified |
 
 **Social media (official links):**
 
